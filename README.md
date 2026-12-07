@@ -7,8 +7,7 @@
 
 ## About
 
-I build fast, accessible web interfaces with TypeScript, React, and Next.js, and I ship open source that real developers use. CS graduate (GPA 3.61, ranked 10th), roughly a year of professional experience.
-
+Someone who genuinely enjoys Building UIs and Engineering stuff.
 ## Contributions
 
 ### Mozilla Firefox DevTools (open source)
