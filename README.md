@@ -2,12 +2,6 @@
 
 <p align="center"><img src="https://prettygit.com/api/card?type=about&username=Ahmed-Elgendy25&theme=skin-noir&v=12" alt="About" width="100%" /></p>
 
-<p align="center"><a href="https://github.com/Ahmed-Elgendy25?tab=overview"><img src="https://prettygit.com/api/card?type=stats&username=Ahmed-Elgendy25&theme=skin-noir&v=12" alt="GitHub stats" width="100%" /></a></p>
-
 <p align="center"><a href="https://github.com/Ahmed-Elgendy25?tab=repositories"><img src="https://prettygit.com/api/card?type=projects&username=Ahmed-Elgendy25&theme=skin-noir&count=4&v=12" alt="Projects" width="100%" /></a></p>
-
-<p align="left"><a href="https://github.com/Ahmed-Elgendy25?tab=repositories&amp;sort=stargazers"><img src="https://prettygit.com/api/card?type=languages&username=Ahmed-Elgendy25&theme=skin-noir&v=12" alt="Top languages" width="100%" /></a></p>
-
-<p align="center"><a href="https://github.com/Ahmed-Elgendy25?tab=overview"><img src="https://prettygit.com/api/card?type=activity&username=Ahmed-Elgendy25&theme=skin-noir&v=12" alt="Contribution activity" width="100%" /></a></p>
 
 <p align="right"><sub>Made with <a href="https://prettygit.com">PrettyGit</a></sub></p>
